@@ -73,6 +73,15 @@
     var m=/^\s*(\d{1,3})\s*번?\s*$/.exec(v||'');
     return m?parseInt(m[1],10):null;
   }
+  var hidden=[];
+  function hide(el){
+    if(el&&el.style.display!=='none'){el.style.display='none';hidden.push(el);}
+  }
+  function restoreAll(){
+    for(var i=0;i<hidden.length;i++){hidden[i].style.display='';}
+    hidden=[];
+  }
+  var numberMode=false;
   function applyNumber(n){
     var hit=false;
     Array.prototype.forEach.call(document.querySelectorAll('.card'),function(c){
@@ -80,19 +89,18 @@
       c.style.display=isHit?'':'none';
       if(isHit)hit=true;
     });
-    Array.prototype.forEach.call(document.querySelectorAll('.panel'),function(p){p.style.display='none';});
-    Array.prototype.forEach.call(document.querySelectorAll('.tabs'),function(t){t.style.display='none';});
-    Array.prototype.forEach.call(document.querySelectorAll('h2.sec'),function(h){
-      var g=h.nextElementSibling;
-      if(h.id==='sec-reels'){
-        h.style.display='';
-        if(g&&g.classList&&g.classList.contains('grid'))g.style.display='';
-        return;
-      }
-      if(g&&g.classList&&g.classList.contains('grid')){h.style.display='none';g.style.display='none';}
+    // 검색 결과 외의 섹션(다른 wrap 안의 제목·카드·검색창 등)을 통째로 숨긴다
+    Array.prototype.forEach.call(document.querySelectorAll('.wrap'),function(w){
+      Array.prototype.forEach.call(w.children,function(el){
+        if(el.id==='reelsPick'){el.style.display='';return;}
+        if(el.tagName==='NAV'){el.style.display='';return;}
+        if(el.classList&&el.classList.contains('searchbar')&&el.querySelector('#searchInput')){el.style.display='';return;}
+        hide(el);
+      });
     });
     var hero=document.getElementById('latestHero');
-    if(hero)hero.style.display='none';
+    if(hero)hide(hero);
+    numberMode=true;
     var info=document.getElementById('searchInfo');
     if(info){
       info.style.display='block';
@@ -104,7 +112,10 @@
   document.addEventListener('input',function(e){
     if(!e.target||e.target.id!=='searchInput')return;
     var n=qnum(e.target.value);
-    if(n===null)return;
+    if(n===null){
+      if(numberMode){restoreAll();numberMode=false;}
+      return;
+    }
     e.stopPropagation();
     applyNumber(n);
   },true);
