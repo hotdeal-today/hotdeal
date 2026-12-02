@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-02T13:10:00+09:00",
+  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
+  "products": [
+    {
+      "no": 1,
+      "name": "포항 구룡포 과메기 야채세트",
+      "short": "꽁치 손질 + 채소·해초까지 한 세트",
+      "price": 33500,
+      "priceText": "33,500원",
+      "origPriceText": "36,000원",
+      "image": "img/reels_products/01_gwamegi.jpg",
+      "link": "https://naver.me/x9Vvx527",
+      "channel": "네이버",
+      "category": "식품",
+      "date": "2026-12-02",
+      "clip": "https://naver.me/FmGBh973",
+      "blog": "https://blog.naver.com/rkwhr83/224498762151"
+    },
+    {
+      "no": 2,
+      "name": "모나코올리브 털집어오리 욕실 배수구 머리카락 제거기, 2개",
+      "short": "욕실 배수구 머리카락 한 번에",
+      "price": 11240,
+      "priceText": "11,240원",
+      "origPriceText": "",
+      "image": "img/duck_tongs_20261201/ohou_main.jpg",
+      "link": "https://link.coupang.com/a/i7u7LYMPv2",
+      "channel": "쿠팡",
+      "category": "생활",
+      "date": "2026-12-01",
+      "clip": "https://naver.me/xoGdEPoE",
+      "blog": ""
+    },
+    {
+      "no": 3,
+      "name": "에어메이드 아쿠아마린 9002 가열살균 가습기",
+      "short": "9L 대용량, 가열살균·열풍건조",
+      "price": 169000,
+      "priceText": "169,000원",
+      "origPriceText": "279,000원",
+      "image": "img/reels_products/03_airmade.jpg",
+      "link": "https://naver.me/ximIs9B0",
+      "channel": "네이버",
+      "category": "가전",
+      "date": "2026-11-29",
+      "clip": "",
+      "blog": "https://m.blog.naver.com/rkwhr83/224491355629"
+    },
+    {
+      "no": 4,
+      "name": "힘가네 정읍 쌍화차 진액 100ml×10포",
+      "short": "수제 진한맛, 한 포씩 간편하게",
+      "price": 28800,
+      "priceText": "28,800원",
+      "origPriceText": "100,000원",
+      "image": "img/reels_products/04_himgane.jpg",
+      "link": "https://brandconnect.naver.com/affiliates/1021862195943840?channelProductNo=6471040253",
+      "channel": "네이버",
+      "category": "식품",
+      "date": "2026-11-29",
+      "clip": "",
+      "blog": "https://blog.naver.com/rkwhr83/224495182815"
+    },
+    {
+      "no": 5,
+      "name": "코스트코 바툼 온에어 욕실온풍기 BTF-4001",
+      "short": "코스트코 겨울 인기템, 욕실 온풍기",
+      "price": 107500,
+      "priceText": "107,500원",
+      "origPriceText": "",
+      "image": "img/reels_products/05_batoum.jpg",
+      "link": "https://link.coupang.com/a/iAi24tiZtQ",
+      "channel": "쿠팡",
+      "category": "가전",
+      "date": "2026-11-19",
+      "clip": "",
+      "blog": ""
+    }
+  ]
+}

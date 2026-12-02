@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>릴스·쿠팡 인기상품 번호검색 | 오늘의 핫딜 BEST</title>
+<meta name="description" content="릴스·클립에 나온 인기 상품을 번호로 바로 찾아보세요. 1번, 2번만 입력하면 그 상품이 나옵니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="릴스·쿠팡 인기상품 번호검색">
+<meta property="og:description" content="영상에 나온 그 상품, 번호로 바로 찾기">
+<meta property="og:url" content="https://hotdeal-today.github.io/hotdeal/pick.html">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;background:#fffbe6;color:#222}
+header{background:#ffcf00;padding:14px 16px 16px;text-align:center;position:sticky;top:0;z-index:10;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+header .back{display:inline-block;font-size:13px;font-weight:700;color:#5a4a00;text-decoration:none;margin-bottom:6px}
+header .back:hover{text-decoration:underline}
+header h1{font-size:21px;font-weight:800;letter-spacing:-.3px}
+header p{font-size:13px;margin-top:4px;color:#5a4a00}
+.ad{text-align:center;font-size:12px;color:#888;padding:9px;background:#fff8dc}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+.searchbar{margin:2px 0 10px}
+.searchbar input{width:100%;box-sizing:border-box;padding:14px 18px;font-size:16px;border:2px solid #ffcf00;border-radius:28px;outline:none;background:#fff;-webkit-appearance:none}
+.searchbar input:focus{border-color:#f5b800;box-shadow:0 0 0 3px rgba(255,207,0,.25)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 14px}
+.chip{border:1.5px solid #e8d44d;background:#fff;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700;color:#5a4a00;cursor:pointer;line-height:1}
+.chip.active{background:#111;border-color:#111;color:#ffcf00}
+#info{font-size:14px;font-weight:700;color:#8a6d00;margin:0 0 12px;min-height:18px}
+#info b{color:#111}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:960px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:#fff;border:1px solid #f0e6b8;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .15s,transform .15s}
+.card.hit{box-shadow:0 0 0 3px #ffcf00;transform:translateY(-2px)}
+.thumb{position:relative;aspect-ratio:1;background:#f7f7f7}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;top:8px;left:8px;background:#111;color:#ffcf00;font-size:15px;font-weight:900;letter-spacing:-.5px;padding:5px 11px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.25);z-index:2}
+.body{padding:10px;display:flex;flex-direction:column;gap:5px;flex:1}
+.name{font-size:13px;font-weight:700;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:36px}
+.short{font-size:11.5px;color:#888;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.price{font-size:16px;font-weight:800;margin-top:2px}
+.orig{font-size:12px;color:#999;text-decoration:line-through;font-weight:400;margin-left:3px}
+.meta{display:flex;gap:5px;flex-wrap:wrap}
+.tag{font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;background:#fff8dc;color:#8a6d00;border:1px solid #f0e6b8}
+.tag.ch{background:#ffcf00;border-color:#ffcf00;color:#222}
+.btns{display:flex;gap:6px;margin-top:auto;padding-top:4px}
+.btn{flex:1;text-align:center;font-size:13px;font-weight:700;padding:9px 0;border-radius:8px;text-decoration:none;line-height:1.2}
+.btn.buy{background:#ffcf00;color:#222}
+.btn.clip{background:#fff;border:1.5px solid #ffcf00;color:#8a6d00}
+.empty{padding:40px 10px;text-align:center;font-size:14px;color:#8a6d00;line-height:1.6}
+.hint{margin-top:22px;font-size:12px;color:#999;text-align:center;line-height:1.6}
+.err{margin:24px 0;padding:16px;border:1px dashed #e8d44d;border-radius:10px;background:#fff;font-size:13px;line-height:1.6;color:#8a6d00}
+footer{text-align:center;padding:24px 16px;font-size:12px;color:#888;background:#fff8dc;margin-top:32px;line-height:1.7}
+footer a{color:#8a6d00;font-weight:700}
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="index.html">← 전체 핫딜 보기</a>
+  <h1>🔥 릴스·쿠팡 인기상품</h1>
+  <p>영상에 나온 그 상품, 번호로 바로 찾기</p>
+</header>
+<div class="ad">[광고] 링크 구매 시 수수료를 지급받습니다.</div>
+<main class="wrap">
+  <div class="searchbar">
+    <input id="q" type="search" inputmode="search" placeholder="번호(1, 1번) 또는 상품명으로 찾기" autocomplete="off" aria-label="번호 또는 상품명 검색">
+  </div>
+  <div class="chips" id="chips"></div>
+  <div id="info"></div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden></p>
+  <p class="hint">번호는 고정입니다. 새 상품은 다음 번호로 이어서 붙고, 이미 나간 번호는 바뀌지 않습니다.</p>
+</main>
+<footer>가격·재고는 판매처 사정에 따라 변동될 수 있습니다.<br>최종 구매 전 판매 페이지에서 확인해 주세요.<br><a href="index.html">← 전체 핫딜 보기</a></footer>
+<script>
+(function(){
+  var DATA_URL='reels_products.json';
+  var input=document.getElementById('q'),
+      grid=document.getElementById('grid'),
+      chips=document.getElementById('chips'),
+      info=document.getElementById('info'),
+      empty=document.getElementById('empty');
+  var items=[], current=null;
+
+  function numOf(v){
+    var m=/^\s*(\d{1,3})\s*번?\s*$/.exec(v||'');
+    return m?parseInt(m[1],10):null;
+  }
+  function makeCard(p){
+    var card=document.createElement('article');
+    card.className='card';
+    card.setAttribute('data-no',String(p.no));
+    card.id='p'+p.no;
+
+    var th=document.createElement('div');th.className='thumb';
+    var b=document.createElement('span');b.className='badge';b.textContent=p.no+'번';th.appendChild(b);
+    var img=document.createElement('img');
+    img.src=p.image;img.alt=p.name;img.loading='lazy';
+    img.onerror=function(){this.style.display='none';};
+    th.appendChild(img);
+    card.appendChild(th);
+
+    var body=document.createElement('div');body.className='body';
+    var name=document.createElement('p');name.className='name';name.textContent=p.name;body.appendChild(name);
+    if(p.short){var sh=document.createElement('p');sh.className='short';sh.textContent=p.short;body.appendChild(sh);}
+    var pr=document.createElement('p');pr.className='price';pr.textContent=p.priceText||(p.price?p.price.toLocaleString('ko-KR')+'원':'');
+    if(p.origPriceText){var o=document.createElement('span');o.className='orig';o.textContent=p.origPriceText;pr.appendChild(o);}
+    body.appendChild(pr);
+
+    var meta=document.createElement('div');meta.className='meta';
+    if(p.channel){var ch=document.createElement('span');ch.className='tag ch';ch.textContent=p.channel;meta.appendChild(ch);}
+    if(p.category){var ca=document.createElement('span');ca.className='tag';ca.textContent=p.category;meta.appendChild(ca);}
+    body.appendChild(meta);
+
+    var btns=document.createElement('div');btns.className='btns';
+    var buy=document.createElement('a');buy.className='btn buy';buy.href=p.link;buy.target='_blank';buy.rel='sponsored noopener';buy.textContent='구매하기';btns.appendChild(buy);
+    if(p.clip){var cl=document.createElement('a');cl.className='btn clip';cl.href=p.clip;cl.target='_blank';cl.rel='noopener';cl.textContent='릴스 보기';btns.appendChild(cl);}
+    body.appendChild(btns);
+    card.appendChild(body);
+    return card;
+  }
+  function buildChips(){
+    var all=document.createElement('button');
+    all.type='button';all.className='chip active';all.textContent='전체';
+    all.addEventListener('click',function(){input.value='';apply('');});
+    chips.appendChild(all);
+    items.forEach(function(p){
+      var c=document.createElement('button');
+      c.type='button';c.className='chip';c.textContent=p.no+'번';
+      c.addEventListener('click',function(){input.value=p.no+'번';apply(input.value);});
+      chips.appendChild(c);
+    });
+    chips.addEventListener('click',function(e){if(e.target.classList.contains('chip')){setActive(e.target);}});
+  }
+  function setActive(el){
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'),function(c){c.classList.remove('active');});
+    if(el) el.classList.add('active');
+  }
+  function apply(raw){
+    var v=(raw||'').trim();
+    var n=numOf(v);
+    var q=v.toLowerCase();
+    var shown=0;
+    items.forEach(function(p){
+      var card=document.getElementById('p'+p.no);
+      var hit;
+      if(n!==null){hit=(p.no===n);}
+      else if(!q){hit=true;}
+      else{hit=(p.name.toLowerCase().indexOf(q)>-1)||((p.short||'').toLowerCase().indexOf(q)>-1)||((p.no+'번')===q);}
+      card.style.display=hit?'':'none';
+      card.classList.toggle('hit', !!(n!==null&&hit));
+      if(hit) shown++;
+    });
+    empty.hidden=shown>0;
+    if(shown===0){
+      empty.textContent=(n!==null)?(n+'번 상품이 아직 없습니다. 다른 번호를 눌러 보세요.'):('"'+v+'"에 해당하는 상품이 없습니다. 번호나 상품명 일부로 다시 찾아보세요.');
+      info.innerHTML='';
+    }else if(n!==null){
+      info.innerHTML='<b>'+n+'번</b> 상품을 보고 있습니다.';
+    }else if(q){
+      info.textContent='검색 결과 '+shown+'개';
+    }else{
+      info.innerHTML='전체 <b>'+items.length+'</b>개 상품';
+    }
+  }
+  input.addEventListener('input',function(){apply(input.value);});
+
+  fetch(DATA_URL,{cache:'no-cache'})
+    .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
+    .then(function(data){
+      items=(data.products||[]).slice().sort(function(a,b){return a.no-b.no;});
+      items.forEach(function(p){grid.appendChild(makeCard(p));});
+      buildChips();
+      var n=null;
+      try{n=parseInt(new URLSearchParams(location.search).get('n'),10);}catch(e){}
+      if(n && items.some(function(p){return p.no===n;})){
+        input.value=n+'번';
+        apply(input.value);
+        var t=document.getElementById('p'+n);
+        if(t&&t.scrollIntoView) t.scrollIntoView({block:'center'});
+      }else{
+        apply('');
+      }
+    })
+    .catch(function(err){
+      info.innerHTML='';
+      var box=document.createElement('div');
+      box.className='err';
+      box.textContent='상품 목록을 불러오지 못했습니다. 잠시 후 새로고침해 주세요. ('+err.message+')';
+      grid.parentNode.insertBefore(box,grid);
+    });
+})();
+</script>
+</body>
+</html>

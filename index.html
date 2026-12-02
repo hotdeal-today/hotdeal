@@ -80,6 +80,131 @@ h2.sec{scroll-margin-top:76px}
 <div id="searchInfo" style="display:none"></div>
 </div>
 <nav class="chnav"><div class="chcol"><a class="chmain" href="#sec-toss">토스</a><div class="chsubs"><a href="#sec-toss">오늘 선착순 특가</a><a href="#sec-best">오늘 많이 구매한 상품</a><a href="#sec-cat">카테고리 인기 상품 순위</a></div></div><div class="chcol"><a class="chmain" href="#sec-coupang">쿠팡</a><div class="chsubs"><a href="#cp-goldbox">골드박스</a><a href="#cp-rocket">로켓배송</a><a href="#cp-fresh">로켓프레시</a><a href="#cp-new">이달의 신상</a><a href="#cp-wow">와우회원 할인</a><a href="#cp-costco">코스트코</a><a href="#cp-daiso">다이소</a></div></div><div class="chcol"><a class="chmain" href="#sec-naver">네이버</a><div class="chsubs"><a href="#nv-appliance">가전</a><a href="#nv-digital">디지털</a><a href="#nv-life">생활잡화</a><a href="#nv-beauty">뷰티</a><a href="#nv-fashion">패션잡화</a><a href="#nv-food">식품</a></div></div><div class="chcol"><a class="chmain" href="#sec-gmarket">지마켓</a><div class="chsubs"><a href="#sec-gmarket">인기 상품</a><a href="#gm-search">상품 검색</a></div></div></nav>
+<!--REELS-PICK-START (릴스·쿠팡 인기상품 번호검색 · 2026-12-02)-->
+<section id="reelsPick" aria-label="릴스·쿠팡 인기상품">
+<style>
+#reelsPick{margin:14px 0 0}
+#reelsPick .rp-cta{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#111;color:#ffcf00;border-radius:14px;padding:14px 16px;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.18)}
+#reelsPick .rp-cta .t{display:block;font-size:16px;font-weight:800;letter-spacing:-.3px}
+#reelsPick .rp-cta .s{display:block;font-size:12px;font-weight:600;color:#ffe680;margin-top:4px}
+#reelsPick .rp-cta .ar{font-size:22px;font-weight:800;flex:none;line-height:1}
+#reelsPick h2.sec{background:#111;color:#ffcf00}
+#reelsPick h2.sec span{color:#ffe680}
+#reelsPick .rp-badge{position:absolute;top:8px;left:8px;background:#111;color:#ffcf00;font-size:15px;font-weight:900;letter-spacing:-.5px;padding:5px 11px;border-radius:999px;z-index:2;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+#reelsPick .rp-more{text-align:right;margin:10px 0 0}
+#reelsPick .rp-more a{font-size:13px;font-weight:700;color:#8a6d00;text-decoration:none}
+</style>
+<a class="rp-cta" href="pick.html">
+  <span><span class="t">🔥 릴스·쿠팡 인기상품 (번호검색)</span><span class="s">영상에 나온 그 상품, 1번·2번만 치면 바로 나옵니다</span></span>
+  <span class="ar">→</span>
+</a>
+<h2 class="sec" id="sec-reels">쿠팡·릴스 인기 상품 <span style="font-size:13px;font-weight:400">1~5번</span></h2>
+<div class="grid" id="reelsGrid"></div>
+<p class="rp-more"><a href="pick.html">번호로 전체 보기 →</a></p>
+<script>
+(function(){
+  if(window.__reelsPick)return;
+  window.__reelsPick=true;
+  var grid=document.getElementById('reelsGrid');
+  if(!grid)return;
+
+  function card(p){
+    var el=document.createElement('div');
+    el.className='card rp-card';
+    el.setAttribute('data-no',String(p.no));
+    el.setAttribute('data-kw','릴스 '+(p.no)+'번');
+
+    var th=document.createElement('div');th.className='thumb';
+    var b=document.createElement('span');b.className='rp-badge';b.textContent=p.no+'번';th.appendChild(b);
+    if(p.image){
+      var im=document.createElement('img');
+      im.src=p.image;im.alt=p.name;im.loading='lazy';
+      im.onerror=function(){this.style.display='none';};
+      th.appendChild(im);
+    }
+    el.appendChild(th);
+
+    var inf=document.createElement('div');inf.className='info';
+    var nm=document.createElement('p');nm.className='name';nm.textContent=p.name;inf.appendChild(nm);
+    var pr=document.createElement('p');pr.className='price';
+    pr.textContent=p.priceText||(p.price?p.price.toLocaleString('ko-KR')+'원':'');
+    if(p.origPriceText){var o=document.createElement('span');o.className='orig';o.textContent=p.origPriceText;pr.appendChild(o);}
+    inf.appendChild(pr);
+
+    var btns=document.createElement('div');btns.className='btns';
+    var buy=document.createElement('a');buy.className='btn buy';buy.href=p.link;buy.target='_blank';buy.rel='sponsored noopener';buy.textContent='구매하기';btns.appendChild(buy);
+    if(p.clip){var cl=document.createElement('a');cl.className='btn review';cl.href=p.clip;cl.target='_blank';cl.rel='noopener';cl.textContent='릴스 보기';btns.appendChild(cl);}
+    inf.appendChild(btns);
+    el.appendChild(inf);
+    return el;
+  }
+
+  var items=[];
+  fetch('reels_products.json',{cache:'no-cache'})
+    .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
+    .then(function(data){
+      items=(data.products||[]).slice().sort(function(a,b){return a.no-b.no;});
+      items.forEach(function(p){grid.appendChild(card(p));});
+      var h=document.getElementById('sec-reels');
+      if(h){var sp=h.querySelector('span');if(sp&&items.length)sp.textContent='1~'+items[items.length-1].no+'번';}
+      tryParam();
+    })
+    .catch(function(){ /* 목록을 못 불러와도 아래 CTA 버튼은 그대로 쓸 수 있다 */ });
+
+  function qnum(v){
+    var m=/^\s*(\d{1,3})\s*번?\s*$/.exec(v||'');
+    return m?parseInt(m[1],10):null;
+  }
+  function applyNumber(n){
+    var hit=false;
+    Array.prototype.forEach.call(document.querySelectorAll('.card'),function(c){
+      var isHit=c.classList.contains('rp-card') && parseInt(c.getAttribute('data-no'),10)===n;
+      c.style.display=isHit?'':'none';
+      if(isHit)hit=true;
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.panel'),function(p){p.style.display='none';});
+    Array.prototype.forEach.call(document.querySelectorAll('.tabs'),function(t){t.style.display='none';});
+    Array.prototype.forEach.call(document.querySelectorAll('h2.sec'),function(h){
+      var g=h.nextElementSibling;
+      if(h.id==='sec-reels'){
+        h.style.display='';
+        if(g&&g.classList&&g.classList.contains('grid'))g.style.display='';
+        return;
+      }
+      if(g&&g.classList&&g.classList.contains('grid')){h.style.display='none';g.style.display='none';}
+    });
+    var hero=document.getElementById('latestHero');
+    if(hero)hero.style.display='none';
+    var info=document.getElementById('searchInfo');
+    if(info){
+      info.style.display='block';
+      info.textContent=hit?(n+'번 상품 1개'):(n+'번 상품이 없습니다');
+    }
+    var sec=document.getElementById('reelsPick');
+    if(sec&&sec.scrollIntoView)sec.scrollIntoView({block:'start'});
+  }
+  document.addEventListener('input',function(e){
+    if(!e.target||e.target.id!=='searchInput')return;
+    var n=qnum(e.target.value);
+    if(n===null)return;
+    e.stopPropagation();
+    applyNumber(n);
+  },true);
+
+  function tryParam(){
+    var n=null;
+    try{n=parseInt(new URLSearchParams(location.search).get('n'),10);}catch(e){}
+    if(!n)return;
+    var found=items.some(function(p){return p.no===n;});
+    var si=document.getElementById('searchInput');
+    if(!found)return;
+    if(si)si.value=n+'번';
+    applyNumber(n);
+  }
+})();
+</script>
+</section>
+<!--REELS-PICK-END-->
 <h2 class="sec sec-deal" id="sec-toss">오늘 선착순 특가</h2>
 <div class="grid">
     <div class="card">
