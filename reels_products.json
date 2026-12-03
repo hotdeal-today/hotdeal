@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T13:10:00+09:00",
+  "updated_at": "2026-12-03T21:05:00+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -77,6 +77,36 @@
       "date": "2026-11-19",
       "clip": "",
       "blog": ""
+    },
+    {
+      "no": 6,
+      "name": "엔퍼센트 5초세척 스텐가습기 NP-PUREPRO S",
+      "short": "5초 세척, 스테인리스 수조 1.1L",
+      "price": 137000,
+      "priceText": "137,000원",
+      "origPriceText": "",
+      "image": "img/reels_products/06_npercent.jpg",
+      "link": "https://vvd.bz/byWN",
+      "channel": "쿠팡",
+      "category": "가전",
+      "date": "2026-12-03",
+      "clip": "",
+      "blog": "https://blog.naver.com/rkwhr83/224498890726"
+    },
+    {
+      "no": 7,
+      "name": "코지바이브 원터치 접이식 크리스마스트리 블랙 180cm 쿨전구 풀세트",
+      "short": "원터치 접이식 180cm, 쿨전구 풀세트",
+      "price": 188900,
+      "priceText": "188,900원",
+      "origPriceText": "",
+      "image": "img/reels_products/07_cozyvibe.jpg",
+      "link": "https://brandconnect.naver.com/affiliates/1023698511594944?channelProductNo=12455802414&ac=b_ed",
+      "channel": "네이버",
+      "category": "인테리어",
+      "date": "2026-12-03",
+      "clip": "",
+      "blog": "https://blog.naver.com/rkwhr83/224502565544"
     }
   ]
 }
