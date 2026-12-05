@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hotdeal-today.github.io/hotdeal/sitemap.xml
