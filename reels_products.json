@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T21:05:00+09:00",
+  "updated_at": "2026-12-05T14:30:00+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -107,6 +107,21 @@
       "date": "2026-12-03",
       "clip": "",
       "blog": "https://blog.naver.com/rkwhr83/224502565544"
+    },
+    {
+      "no": 8,
+      "name": "알로코리아 휴대용 충전식 손난로 보조배터리 알밤 + C타입 충전 케이블 세트",
+      "short": "130g 알밤 손난로, 3단 양면발열·보조배터리 겸용",
+      "price": 21900,
+      "priceText": "21,900원",
+      "origPriceText": "86,330원",
+      "image": "img/reels_products/08_allokorea.jpg",
+      "link": "https://link.coupang.com/a/jd85WSc5ro",
+      "channel": "쿠팡",
+      "category": "생활",
+      "date": "2026-12-05",
+      "clip": "",
+      "blog": ""
     }
   ]
 }
