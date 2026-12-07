@@ -177,16 +177,25 @@ footer a{color:#8a6d00;font-weight:700}
   fetch(DATA_URL,{cache:'no-cache'})
     .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
     .then(function(data){
-      items=(data.products||[]).slice().sort(function(a,b){return a.no-b.no;});
+      items=(data.products||[]).slice().sort(function(a,b){
+        return (b.no||0)-(a.no||0);   /* 번호가 클수록 최근 등록 → 최신순(10,9,8…) */
+      });
       items.forEach(function(p){grid.appendChild(makeCard(p));});
       buildChips();
-      var n=null;
-      try{n=parseInt(new URLSearchParams(location.search).get('n'),10);}catch(e){}
+      var n=null,qv='';
+      try{
+        var sp=new URLSearchParams(location.search);
+        n=parseInt(sp.get('n'),10);
+        qv=(sp.get('q')||'').trim();
+      }catch(e){}
       if(n && items.some(function(p){return p.no===n;})){
         input.value=n+'번';
         apply(input.value);
         var t=document.getElementById('p'+n);
         if(t&&t.scrollIntoView) t.scrollIntoView({block:'center'});
+      }else if(qv){
+        input.value=qv;
+        apply(qv);
       }else{
         apply('');
       }

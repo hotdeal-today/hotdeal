@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T17:07:53+09:00",
+  "updated_at": "2026-12-07T17:40:00+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -134,6 +134,21 @@
       "link": "https://link.coupang.com/a/jhAL28j1no",
       "channel": "쿠팡",
       "category": "가전",
+      "date": "2026-12-07",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 10,
+      "name": "듀얼후크 2+2 자동차 후크걸이 헤드레스트 고리 걸쇄 행거 휴대폰거치 가방 봉지",
+      "short": "헤드레스트 봉에 끼우기만 하면 끝, 2+2 네 개",
+      "price": 6990,
+      "priceText": "6,990원",
+      "origPriceText": "",
+      "image": "img/reels_products/10_dualhook.jpg",
+      "link": "https://link.coupang.com/a/jhFhgMBG7U",
+      "channel": "쿠팡",
+      "category": "자동차",
       "date": "2026-12-07",
       "clip": "",
       "blog": ""
