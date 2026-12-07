@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T17:40:00+09:00",
+  "updated_at": "2026-12-07T20:08:00+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -149,6 +149,21 @@
       "link": "https://link.coupang.com/a/jhFhgMBG7U",
       "channel": "쿠팡",
       "category": "자동차",
+      "date": "2026-12-07",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 11,
+      "name": "다샵 3중 에어캡 베란다형 지퍼식 방풍 바람막이",
+      "short": "지퍼로 여닫는 3중 에어캡, 베란다 창 한 장에",
+      "price": 31360,
+      "priceText": "31,360원",
+      "origPriceText": "32,090원",
+      "image": "img/reels_products/11_dasop_aircap.jpg",
+      "link": "https://link.coupang.com/a/jhRpcQLeI8",
+      "channel": "쿠팡",
+      "category": "생활",
       "date": "2026-12-07",
       "clip": "",
       "blog": ""
