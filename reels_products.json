@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T21:45:00+09:00",
+  "updated_at": "2026-12-09T22:36:00+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -192,6 +192,21 @@
       "origPriceText": "37,600원",
       "image": "img/reels_products/13_popcorn_pen.jpg",
       "link": "https://link.coupang.com/a/jlhL24nFsq",
+      "channel": "쿠팡",
+      "category": "완구",
+      "date": "2026-12-09",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 14,
+      "name": "KC인증 크리스마스 손가락 빔 프로젝터 미니 LED 빔 4+4",
+      "short": "손가락에 끼우면 도안이 빔으로, 50개 도안 랜덤 8P(4P+4P) 구성",
+      "price": 10200,
+      "priceText": "10,200원",
+      "origPriceText": "15,000원",
+      "image": "img/reels_products/14_finger_beam.jpg",
+      "link": "https://link.coupang.com/a/jljKzM73zU",
       "channel": "쿠팡",
       "category": "완구",
       "date": "2026-12-09",
