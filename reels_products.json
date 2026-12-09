@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T20:52:00+09:00",
+  "updated_at": "2026-12-09T21:45:00+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -179,6 +179,21 @@
       "link": "https://link.coupang.com/a/jlehONOVMG",
       "channel": "쿠팡",
       "category": "주방",
+      "date": "2026-12-09",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 13,
+      "name": "3D 입체 팝콘 그림 그리기 펜 5박스 / 크리스마스 선물 (부풀어오르는 펜)",
+      "short": "드라이기로 3초면 평면 그림이 입체 팝콘으로",
+      "price": 29000,
+      "priceText": "29,000원",
+      "origPriceText": "37,600원",
+      "image": "img/reels_products/13_popcorn_pen.jpg",
+      "link": "https://link.coupang.com/a/jlhL24nFsq",
+      "channel": "쿠팡",
+      "category": "완구",
       "date": "2026-12-09",
       "clip": "",
       "blog": ""
