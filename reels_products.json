@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T20:08:00+09:00",
+  "updated_at": "2026-12-09T20:52:00+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -165,6 +165,21 @@
       "channel": "쿠팡",
       "category": "생활",
       "date": "2026-12-07",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 12,
+      "name": "일제호쿠아 사각철재팬 (소) / 사각팬 / 계란말이팬",
+      "short": "일본산 철제 사각팬, 계란말이 한 번에",
+      "price": 15570,
+      "priceText": "15,570원",
+      "origPriceText": "27,200원",
+      "image": "img/reels_products/12_hokua_ironpan.jpg",
+      "link": "https://link.coupang.com/a/jlehONOVMG",
+      "channel": "쿠팡",
+      "category": "주방",
+      "date": "2026-12-09",
       "clip": "",
       "blog": ""
     }
