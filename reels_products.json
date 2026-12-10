@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T22:40:00+09:00",
+  "updated_at": "2026-12-10T22:50:00+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -239,6 +239,21 @@
       "link": "https://link.coupang.com/a/jmZgWLD88G",
       "channel": "쿠팡",
       "category": "인테리어",
+      "date": "2026-12-10",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 17,
+      "name": "샌드로 밤 빛 모래 야광 케이스 에어팟 호환 (딥씨웨이브, 에어팟 프로3)",
+      "short": "빛을 머금었다가 어둠에서 은은하게 빛나는 모래 웨이브 에어팟 케이스",
+      "price": null,
+      "priceText": "가격 확인",
+      "origPriceText": "",
+      "image": "img/reels_products/17_sandrow_airpods.jpg",
+      "link": "https://link.coupang.com/a/jm0QaWTvgG",
+      "channel": "쿠팡",
+      "category": "생활",
       "date": "2026-12-10",
       "clip": "",
       "blog": ""
