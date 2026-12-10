@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T22:30:00+09:00",
+  "updated_at": "2026-12-10T22:40:00+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -222,6 +222,21 @@
       "origPriceText": "",
       "image": "img/reels_products/15_christmas_beam.jpg",
       "link": "https://link.coupang.com/a/jmZcysnkrc",
+      "channel": "쿠팡",
+      "category": "인테리어",
+      "date": "2026-12-10",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 16,
+      "name": "헬로키티 크리스마스 트리 조명 캐릭터 무드등 C타입 충전식 인테리어 장식 선물",
+      "short": "별까지 불 들어오는 헬로키티 트리 무드등, C타입 충전",
+      "price": null,
+      "priceText": "가격 확인",
+      "origPriceText": "",
+      "image": "img/reels_products/16_hellokitty.jpg",
+      "link": "https://link.coupang.com/a/jmZgWLD88G",
       "channel": "쿠팡",
       "category": "인테리어",
       "date": "2026-12-10",
