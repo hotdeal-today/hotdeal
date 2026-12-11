@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T22:50:00+09:00",
+  "updated_at": "2026-12-11T20:00:00+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -255,6 +255,21 @@
       "channel": "쿠팡",
       "category": "생활",
       "date": "2026-12-10",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 18,
+      "name": "루비코코 스푼 밀폐 양념통 유리 양념병 조미료통 세트, 400ml, 4개",
+      "short": "뚜껑 걸쇠로 밀폐되는 유리 양념통, 스푼 포함 400ml 4개",
+      "price": 16680,
+      "priceText": "16,680원",
+      "origPriceText": "28,400원",
+      "image": "img/reels_products/18_rubycoco_spice.jpg",
+      "link": "https://link.coupang.com/a/joq8iL0cUK",
+      "channel": "쿠팡",
+      "category": "주방",
+      "date": "2026-12-11",
       "clip": "",
       "blog": ""
     }
