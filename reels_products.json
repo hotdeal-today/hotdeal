@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T20:30:00+09:00",
+  "updated_at": "2026-12-11T20:40:00+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -284,6 +284,21 @@
       "link": "https://link.coupang.com/a/jownLcVzMG",
       "channel": "쿠팡",
       "category": "생활",
+      "date": "2026-12-11",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 20,
+      "name": "LINSHU 원터치 쌀통 밀폐 방습, 크림 화이트, 1개",
+      "short": "버튼 한 번에 쌀이 톡, 밀폐·방습 크림 화이트 쌀통",
+      "price": 23240,
+      "priceText": "23,240원",
+      "origPriceText": "",
+      "image": "img/reels_products/20_linshu_rice_container.jpg",
+      "link": "https://link.coupang.com/a/jow0ivnVfM",
+      "channel": "쿠팡",
+      "category": "주방",
       "date": "2026-12-11",
       "clip": "",
       "blog": ""
