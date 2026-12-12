@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T20:40:00+09:00",
+  "updated_at": "2026-12-12T11:05:00+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -300,6 +300,66 @@
       "channel": "쿠팡",
       "category": "주방",
       "date": "2026-12-11",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 21,
+      "name": "통나무집 닭갈비 밀키트 2인분",
+      "short": "춘천 통나무집 닭갈비, 고기·야채·떡까지 들어 2인분 한 번에",
+      "price": 32000,
+      "priceText": "32,000원",
+      "origPriceText": "",
+      "image": "img/reels_products/21_tongnamujip_dakgalbi.jpg",
+      "link": "https://link.coupang.com/a/joMkr1BN36",
+      "channel": "쿠팡",
+      "category": "식품",
+      "date": "2026-12-12",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 22,
+      "name": "마이셰프 The 푸짐한 햄폭탄 부대전골 밀키트 2인분",
+      "short": "햄·소시지 듬뿍 부대전골, 끓이기만 하면 2인분 완성",
+      "price": 16050,
+      "priceText": "16,050원",
+      "origPriceText": "",
+      "image": "img/reels_products/22_myschef_ham_budaejeongol.jpg",
+      "link": "https://link.coupang.com/a/joMkr72tMG",
+      "channel": "쿠팡",
+      "category": "식품",
+      "date": "2026-12-12",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 23,
+      "name": "애슐리 베이컨 투움바 빠네 파스타 1~2인분",
+      "short": "빠네 빵에 베이컨 투움바 파스타, 냉동이라 필요할 때 한 끼",
+      "price": 10160,
+      "priceText": "10,160원",
+      "origPriceText": "",
+      "image": "img/reels_products/23_ashley_bacon_pane_pasta.jpg",
+      "link": "https://link.coupang.com/a/joMkscHqZo",
+      "channel": "쿠팡",
+      "category": "식품",
+      "date": "2026-12-12",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 24,
+      "name": "프레시지 마라탕 2인분",
+      "short": "소고기·청경채·건면까지, 끓이면 마라탕 2인분 완성",
+      "price": 17900,
+      "priceText": "17,900원",
+      "origPriceText": "",
+      "image": "img/reels_products/24_freshji_maratang.jpg",
+      "link": "https://link.coupang.com/a/joMkshvllI",
+      "channel": "쿠팡",
+      "category": "식품",
+      "date": "2026-12-12",
       "clip": "",
       "blog": ""
     }
