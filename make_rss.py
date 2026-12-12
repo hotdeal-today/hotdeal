@@ -53,12 +53,13 @@ def last_write_time():
             ["git", "log", "-1", "--format=%cI", "--", "index.html"],
             cwd=str(ROOT), capture_output=True, text=True, timeout=15).stdout.strip()
         if out:
-            dt = datetime.fromisoformat(out.replace("Z", "+00:00"))
-            return dt.astimezone(KST)
+            dt = datetime.fromisoformat(out.replace("Z", "+00:00")).astimezone(KST)
+            # 같은 날 여러 번 돌려도 결과가 같도록 그날 07:00 로 고정한다.
+            return dt.replace(hour=7, minute=0, second=0, microsecond=0)
     except Exception:  # noqa: BLE001
         pass
     dt = datetime.fromtimestamp(INDEX.stat().st_mtime, KST)
-    return dt
+    return dt.replace(hour=7, minute=0, second=0, microsecond=0)
 
 
 def collect():
