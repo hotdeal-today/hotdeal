@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T11:05:00+09:00",
+  "updated_at": "2026-12-13T10:25:00+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -360,6 +360,66 @@
       "channel": "쿠팡",
       "category": "식품",
       "date": "2026-12-12",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 25,
+      "name": "프로쉬 그린레몬 식기세척기 세제 미니",
+      "short": "그린레몬 향 식기세척기 세제 미니",
+      "price": 28600,
+      "priceText": "28,600원",
+      "origPriceText": "",
+      "image": "img/reels_products/25_frosch_mini.jpg",
+      "link": "https://link.coupang.com/a/jqMrrde8yq",
+      "channel": "쿠팡",
+      "category": "주방",
+      "date": "2026-12-13",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 26,
+      "name": "코멧 홈 BPA FREE 프레시 실리콘 스탠딩 지퍼백",
+      "short": "세워서 보관하는 BPA FREE 실리콘 지퍼백",
+      "price": 9490,
+      "priceText": "9,490원",
+      "origPriceText": "",
+      "image": "img/reels_products/26_comet_silicone_bag.jpg",
+      "link": "https://link.coupang.com/a/jqMrwsXSrA",
+      "channel": "쿠팡",
+      "category": "주방",
+      "date": "2026-12-13",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 27,
+      "name": "풀라스 강력 니트 세탁소 충전식 옷 보풀제거기 LR3000",
+      "short": "충전식으로 깔끔하게 밀리는 의류 보풀제거기",
+      "price": 40420,
+      "priceText": "40,420원",
+      "origPriceText": "",
+      "image": "img/reels_products/27_pullas_lint_remover.jpg",
+      "link": "https://link.coupang.com/a/jqMrAJNCNM",
+      "channel": "쿠팡",
+      "category": "생활",
+      "date": "2026-12-13",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 28,
+      "name": "코멧 에어프라이어 종이호일 중형 16cm",
+      "short": "기름·양념 샐 걱정 없는 16cm 종이호일",
+      "price": 5790,
+      "priceText": "5,790원",
+      "origPriceText": "",
+      "image": "img/reels_products/28_comet_airfryer_foil.jpg",
+      "link": "https://link.coupang.com/a/jqMsakB1qe",
+      "channel": "쿠팡",
+      "category": "주방",
+      "date": "2026-12-13",
       "clip": "",
       "blog": ""
     }
