@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T10:09:19+09:00",
+  "updated_at": "2026-12-14T17:41:19+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -432,21 +432,6 @@
       "origPriceText": "",
       "image": "img/reels_products/29_salt_dispenser.jpg",
       "link": "https://link.coupang.com/a/jrNZfTl8qy",
-      "channel": "쿠팡",
-      "category": "주방",
-      "date": "2026-12-13",
-      "clip": "",
-      "blog": ""
-    },
-    {
-      "no": 30,
-      "name": "노셔너리 정량추출 양념통",
-      "short": "한 번 누를 때마다 정량 추출되는 조미료 양념통",
-      "price": 8990,
-      "priceText": "8,990원",
-      "origPriceText": "",
-      "image": "img/reels_products/30_notionary_seasoning.jpg",
-      "link": "https://link.coupang.com/a/jrN4DW13Xo",
       "channel": "쿠팡",
       "category": "주방",
       "date": "2026-12-13",
