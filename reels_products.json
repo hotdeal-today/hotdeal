@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T17:41:19+09:00",
+  "updated_at": "2026-12-14T17:45:32+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -494,6 +494,21 @@
       "link": "https://link.coupang.com/a/jsrpaj6hCC",
       "channel": "쿠팡",
       "category": "식품",
+      "date": "2026-12-14",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 35,
+      "name": "구띵 접착식 두꺼운 방수 기름때 방지 주방 알루미늄 시트지, 60cm x 5m, 2개",
+      "short": "붙이기만 하면 끝, 튀는 기름·양념 걱정 없는 주방 알루미늄 시트지",
+      "price": 15150,
+      "priceText": "15,150원",
+      "origPriceText": "",
+      "image": "img/reels_products/35_oil_sheet.jpg",
+      "link": "https://link.coupang.com/a/jtjCDirTwG",
+      "channel": "쿠팡",
+      "category": "주방",
       "date": "2026-12-14",
       "clip": "",
       "blog": ""
