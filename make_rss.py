@@ -30,15 +30,21 @@ DESC = ("토스 선착순 특가·쿠팡 골드박스·코스트코·지마켓 �
 KST = timezone(timedelta(hours=9))
 LIMIT = 50
 
-CARD_RE = re.compile(r'<div class="card">(.*?)(?=<div class="card">|<h2 class="sec|</body>)', re.S)
+CARD_RE = re.compile(
+    r'<(?:div|article) class="card"[^>]*>(.*?)(?=<(?:div|article) class="card"|<h2 class="sec'
+    r'|<section class="sec|</body>)', re.S)
 SEC_RE = re.compile(r'<h2 class="sec[^"]*"(?:[^>]*?)>(.*?)</h2>', re.S)
+NEWSEC_RE = re.compile(
+    r'<section class="sec" id="s-([a-z\-]+)"[^>]*>'
+    r'(?:<a id="([^"]+)"[^>]*></a>)?\s*<div class="shead"><span class="em">[^<]*</span>'
+    r'<div class="st"><h2>(.*?)</h2>', re.S)
 ID_RE = re.compile(r'\bid="([^"]+)"')
-NAME_RE = re.compile(r'<p class="name">(.*?)</p>', re.S)
-PRICE_RE = re.compile(r'<p class="price">(.*?)</p>', re.S)
-DISC_RE = re.compile(r'<span class="disc">(.*?)</span>', re.S)
-REVIEW_RE = re.compile(r'<span class="review">(.*?)</span>', re.S)
-BUY_RE = re.compile(r'<a class="btn buy" href="([^"]+)"', re.S)
-
+NAME_RE = re.compile(r'<p class="name">(.*?)</p>|<a class="nm"[^>]*>(.*?)</a>|<span class="nm">(.*?)</span>', re.S)
+PRICE_RE = re.compile(r'<p class="price">(.*?)</p>|<div class="pr">(.*?)</div>', re.S)
+ORIG_RE = re.compile(r'<span class="orig">(.*?)</span>|<s>(.*?)</s>', re.S)
+DISC_RE = re.compile(r'<span class="(?:disc|bd-disc)">(.*?)</span>', re.S)
+REVIEW_RE = re.compile(r'<span class="(?:review|rt)">(.*?)</span>', re.S)
+BUY_RE = re.compile(r'<a class="(?:btn buy|buy)" href="([^"]+)"', re.S)
 
 def clean(text):
     text = re.sub(r"<[^>]+>", " ", text or "")
@@ -63,16 +69,22 @@ def last_write_time():
 
 
 def collect():
-    """문서 순서대로 (section_title, section_id, name, price, orig, disc, review, buy)."""
+    """문서 순서대로 (section_title, section_anchor, name, price, orig, disc, review, buy)."""
     text = INDEX.read_text(encoding="utf-8")
-    # 섹션 경계: (위치, 제목, id)
     sections = []
+    # 예전 마크업: <h2 class="sec" id="...">
     for m in SEC_RE.finditer(text):
         tag_start = text.rfind("<", 0, m.start(1))
         head_tag = text[tag_start:m.end()]
         sid = ID_RE.search(head_tag)
         title = clean(re.sub(r'<span[^>]*>.*?</span>', "", m.group(1), flags=re.S))
         sections.append((m.start(), title, sid.group(1) if sid else ""))
+    # 2026-12-14 개편 마크업: <section class="sec" id="s-toss"> … <h2>토스</h2>
+    for m in NEWSEC_RE.finditer(text):
+        title = clean(m.group(3))
+        anchor = m.group(2) or ("s-" + m.group(1))
+        sections.append((m.start(), title, anchor))
+    sections.sort()
 
     def section_of(pos):
         cur = ("최신 핫딜", "")
@@ -87,23 +99,24 @@ def collect():
     for m in CARD_RE.finditer(text):
         chunk = m.group(1)
         nm = NAME_RE.search(chunk)
-        if not nm:
+        name = next((g for g in (nm.groups() if nm else ()) if g), None) if nm else None
+        if not name:
             continue
         title, sid = section_of(m.start())
         price_html = PRICE_RE.search(chunk)
         price = orig = ""
         if price_html:
-            raw = price_html.group(1)
-            orig_m = re.search(r'<span class="orig">(.*?)</span>', raw, re.S)
-            orig = clean(orig_m.group(1)) if orig_m else ""
-            price = clean(re.sub(r'<span class="orig">.*?</span>', "", raw, flags=re.S))
+            raw = next((g for g in price_html.groups() if g), "")
+            orig_m = ORIG_RE.search(raw)
+            orig = clean(next((g for g in orig_m.groups() if g), "")) if orig_m else ""
+            price = clean(ORIG_RE.sub("", raw))
         disc = DISC_RE.search(chunk)
         review = REVIEW_RE.search(chunk)
         buy = BUY_RE.search(chunk)
         out.append({
             "section": title,
             "sid": sid,
-            "name": clean(nm.group(1)),
+            "name": clean(name),
             "price": price,
             "orig": orig,
             "disc": clean(disc.group(1)) if disc else "",
