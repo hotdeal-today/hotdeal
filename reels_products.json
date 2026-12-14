@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T10:25:00+09:00",
+  "updated_at": "2026-12-14T10:09:19+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -450,6 +450,66 @@
       "channel": "쿠팡",
       "category": "주방",
       "date": "2026-12-13",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 31,
+      "name": "트롤리 크리스마스 선물세트 코스트코 젤리",
+      "short": "지구젤리·버거젤리까지 담긴 트롤리 크리스마스 선물세트",
+      "price": 21990,
+      "priceText": "21,990원",
+      "origPriceText": "",
+      "image": "img/reels_products/31_trolli_xmas.jpg",
+      "link": "https://link.coupang.com/a/jsro94BdGS",
+      "channel": "쿠팡",
+      "category": "식품",
+      "date": "2026-12-14",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 32,
+      "name": "코스트코 사브레 치즈크림 크레페 프랑스 디저트 대용량",
+      "short": "바삭한 크레페에 진한 치즈크림, 20g 60개 대용량",
+      "price": 14880,
+      "priceText": "14,880원",
+      "origPriceText": "",
+      "image": "img/reels_products/32_sable_cheese_crepe.jpg",
+      "link": "https://link.coupang.com/a/jsro99KfCu",
+      "channel": "쿠팡",
+      "category": "식품",
+      "date": "2026-12-14",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 33,
+      "name": "부샤드 벨기에 초코 씨솔트 밀크 초콜릿 75개",
+      "short": "코스트코 인기 부샤드, 씨솔트 밀크초콜릿 75개입",
+      "price": 16080,
+      "priceText": "16,080원",
+      "origPriceText": "",
+      "image": "img/reels_products/33_bouchard_75.jpg",
+      "link": "https://link.coupang.com/a/jsrpafCie4",
+      "channel": "쿠팡",
+      "category": "식품",
+      "date": "2026-12-14",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 34,
+      "name": "피넛퍼스 피넛버터 웨하스 대용량 과자 500g",
+      "short": "땅콩버터 꽉 채운 바삭한 웨하스, 500g 대용량",
+      "price": 12900,
+      "priceText": "12,900원",
+      "origPriceText": "",
+      "image": "img/reels_products/34_peanutpus_wafer.jpg",
+      "link": "https://link.coupang.com/a/jsrpaj6hCC",
+      "channel": "쿠팡",
+      "category": "식품",
+      "date": "2026-12-14",
       "clip": "",
       "blog": ""
     }
