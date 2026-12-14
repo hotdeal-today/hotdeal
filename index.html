@@ -103,7 +103,7 @@ main{max-width:1160px;margin:0 auto;padding:0 0 8px}
 
 /* ── card ───────────────────────────── */
 .card{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(23,20,14,.03)}
-.card .th{position:relative;aspect-ratio:16/10;background:var(--paper2)}
+.card .th{position:relative;aspect-ratio:16/9;background:var(--paper2)}
 .card .th img{object-position:center 45%}
 .card .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .rline .limg img{width:100%;height:100%;object-fit:cover;display:block}
@@ -116,20 +116,20 @@ main{max-width:1160px;margin:0 auto;padding:0 0 8px}
 .bd{padding:3px 4px 4px;display:flex;flex-direction:column;gap:1px;flex:1;min-width:0}
 .nm{font-size:9px;line-height:12px;font-weight:700;color:var(--ink);text-decoration:none;display:block;height:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.3px;word-break:keep-all}
 /* 줄마다 카드 내용 줄 수를 맞춰 아래끝이 들쭉날쭉하지 않게 한다 (.page.pn·.prt·.pd) */
-.note{font-size:8px;font-weight:800;color:var(--gmarket);line-height:10px;display:none;height:10px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.note{font-size:7.5px;font-weight:800;color:var(--gmarket);line-height:9px;display:none;height:9px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .page.pn .note{display:block}
 .pr{display:flex;align-items:baseline;gap:3px;flex-wrap:nowrap;margin:0;min-width:0;height:13px;line-height:13px;overflow:hidden}
 .pr b{font-size:10.5px;font-weight:900;letter-spacing:-.5px;white-space:normal;word-break:keep-all;overflow-wrap:break-word;min-width:0}
 .pr s{font-size:8px;color:#aaa08e;font-weight:600;white-space:nowrap}
-.rt{font-size:8px;color:var(--mute);font-weight:700;letter-spacing:-.1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:none;height:10px;line-height:10px}
+.rt{font-size:8px;color:var(--mute);font-weight:700;letter-spacing:-.1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:none;height:9px;line-height:9px}
 .page.prt .rt{display:block}
-.dots{display:none;gap:2px;align-items:center;height:10px}
+.dots{display:none;gap:2px;align-items:center;height:9px}
 .page.pd .dots{display:flex}
 .dots i{width:6px;height:6px;border-radius:50%;border:1px solid rgba(0,0,0,.18);display:block;flex:none}
 .dots em{font-style:normal;font-size:7.5px;color:var(--mute);font-weight:800;margin-left:1px;white-space:nowrap}
 .act{display:flex;gap:3px;padding-top:0;margin-top:2px}
 @media(max-width:760px){.pr s{display:none}}
-.act>a,.act>span{flex:1;display:flex;align-items:center;justify-content:center;height:18px;text-align:center;font-size:8px;font-weight:900;padding:2.5px 0;border-radius:4px;text-decoration:none;line-height:1.15;letter-spacing:-.35px;white-space:nowrap;overflow:hidden}
+.act>a,.act>span{flex:1;display:flex;align-items:center;justify-content:center;height:17px;text-align:center;font-size:8px;font-weight:900;padding:2.5px 0;border-radius:4px;text-decoration:none;line-height:1.15;letter-spacing:-.35px;white-space:nowrap;overflow:hidden}
 .act .buy{background:var(--ink);color:var(--yellow)}
 .act .buy.off{background:var(--paper2);color:var(--mute)}
 .act .rev{background:#fff;border:1.5px solid var(--line);color:var(--ink2);flex:0 0 34%;font-size:8.5px}
