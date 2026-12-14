@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T17:45:32+09:00",
+  "updated_at": "2026-12-14T18:15:00+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -435,6 +435,21 @@
       "channel": "쿠팡",
       "category": "주방",
       "date": "2026-12-13",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 30,
+      "name": "노바리움 다용도 만능 변형걸이, 베이지, 2개",
+      "short": "구부려 원하는 모양으로, 어디든 걸어두는 만능 변형걸이",
+      "price": 24900,
+      "priceText": "24,900원",
+      "origPriceText": "29,800원",
+      "image": "img/reels_products/30_novarium_hanger.jpg",
+      "link": "https://link.coupang.com/a/jtlH1sWPFA",
+      "channel": "쿠팡",
+      "category": "생활",
+      "date": "2026-12-14",
       "clip": "",
       "blog": ""
     },
