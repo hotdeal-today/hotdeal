@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T18:15:00+09:00",
+  "updated_at": "2026-12-16T17:35:00+09:00",
   "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
   "products": [
     {
@@ -525,6 +525,66 @@
       "channel": "쿠팡",
       "category": "주방",
       "date": "2026-12-14",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 36,
+      "name": "루니스 발난로 파티션 히터 (+무릎담요) 히팅패드 전기 난로 사무실 온열기, 3면, 그레이",
+      "short": "책상 아래 3면으로 감싸는 발난로, 무릎담요까지 포함",
+      "price": 59900,
+      "priceText": "59,900원",
+      "origPriceText": "",
+      "image": "img/reels_products/36_footwarmer.jpg",
+      "link": "https://link.coupang.com/a/jwCRdNhFme",
+      "channel": "쿠팡",
+      "category": "가전",
+      "date": "2026-12-16",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 37,
+      "name": "타이트엔드 후디 기모 넥워머, 블랙",
+      "short": "목·귀까지 덮는 기모 후디 넥워머, 출퇴근길 필수",
+      "price": 9900,
+      "priceText": "9,900원",
+      "origPriceText": "",
+      "image": "img/reels_products/37_neckwarmer.jpg",
+      "link": "https://link.coupang.com/a/jwCRdSriz6",
+      "channel": "쿠팡",
+      "category": "생활",
+      "date": "2026-12-16",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 38,
+      "name": "카프 LED 휴대용 충전식 대용량 잔량표시 온도조절 양면 발열 손난로 보조배터리 10000mAh, KF-HW1, 베이지",
+      "short": "10000mAh 보조배터리 겸 양면 발열 충전식 손난로",
+      "price": 24400,
+      "priceText": "24,400원",
+      "origPriceText": "",
+      "image": "img/reels_products/38_handwarmer.jpg",
+      "link": "https://link.coupang.com/a/jwCRdXeecK",
+      "channel": "쿠팡",
+      "category": "생활",
+      "date": "2026-12-16",
+      "clip": "",
+      "blog": ""
+    },
+    {
+      "no": 39,
+      "name": "하루온 붙이는 핫팩 50g 10개입, 10개",
+      "short": "붙이기만 하면 따뜻한 하루온 핫팩, 10개입",
+      "price": 35180,
+      "priceText": "35,180원",
+      "origPriceText": "",
+      "image": "img/reels_products/39_hotpack.jpg",
+      "link": "https://link.coupang.com/a/jwCRd3jvi0",
+      "channel": "쿠팡",
+      "category": "생활",
+      "date": "2026-12-16",
       "clip": "",
       "blog": ""
     }
