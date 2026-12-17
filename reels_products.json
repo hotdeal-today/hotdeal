@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T18:15:00+09:00",
+ "updated_at": "2026-12-17T19:00:00+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -659,6 +659,21 @@
    "link": "https://link.coupang.com/a/jykojcsIsS",
    "channel": "쿠팡",
    "category": "생활",
+   "date": "2026-12-17",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 45,
+   "name": "오마뎅 진짜 부산 떡볶이 (쌀떡) (냉동), 352g, 2개",
+   "short": "1~2인분씩 352g 2팩, 쌀떡·어묵·소스까지 한 봉",
+   "price": 11320,
+   "priceText": "11,320원",
+   "origPriceText": "",
+   "image": "img/reels_products/45_omadeng_tteokbokki.jpg",
+   "link": "https://link.coupang.com/a/jyniG8fXaL",
+   "channel": "쿠팡",
+   "category": "식품",
    "date": "2026-12-17",
    "clip": "",
    "blog": ""
