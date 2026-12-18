@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T19:00:00+09:00",
+ "updated_at": "2026-12-18T17:15:00+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -675,6 +675,66 @@
    "channel": "쿠팡",
    "category": "식품",
    "date": "2026-12-17",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 46,
+   "name": "[코스트코] ILE DE FRANCE 미니쉘 딸기크림치즈 20GX18 (냉장), 20g, 18개",
+   "short": "조개 모양 미니쉘 안에 달콤한 딸기 크림치즈, 20g×18개",
+   "price": 17980,
+   "priceText": "17,980원",
+   "origPriceText": "",
+   "image": "img/reels_products/46_iledefrance_minishell.jpg",
+   "link": "https://link.coupang.com/a/jzUPHzYVzw",
+   "channel": "쿠팡",
+   "category": "식품",
+   "date": "2026-12-18",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 47,
+   "name": "보르니에르 홀그레인 머스타드, 210g, 1개",
+   "short": "톡톡 씹히는 통 겨자씨, 프랑스 디종 홀그레인 머스타드",
+   "price": 5370,
+   "priceText": "5,370원",
+   "origPriceText": "",
+   "image": "img/reels_products/47_bornier_mustard.jpg",
+   "link": "https://link.coupang.com/a/jzUB0auz1M",
+   "channel": "쿠팡",
+   "category": "식품",
+   "date": "2026-12-18",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 48,
+   "name": "연세우유 생크림 우유롤 (냉동), 330g, 2박스",
+   "short": "촉촉한 우유롤에 생크림 가득, 330g 2박스 냉동",
+   "price": 24120,
+   "priceText": "24,120원",
+   "origPriceText": "27,260원",
+   "image": "img/reels_products/48_yonsei_cream_roll.jpg",
+   "link": "https://link.coupang.com/a/jzUryFBWqi",
+   "channel": "쿠팡",
+   "category": "식품",
+   "date": "2026-12-18",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 49,
+   "name": "곰곰 꼬치 어묵 (냉동), 800g, 1개",
+   "short": "꼬치에 꿴 곰곰 어묵 800g, 냉동 간식·국물용",
+   "price": 9820,
+   "priceText": "9,820원",
+   "origPriceText": "",
+   "image": "img/reels_products/49_gomgom_fishcake.jpg",
+   "link": "https://link.coupang.com/a/jzUVqGJr2a",
+   "channel": "쿠팡",
+   "category": "식품",
+   "date": "2026-12-18",
    "clip": "",
    "blog": ""
   }
