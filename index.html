@@ -46,7 +46,7 @@ button{font-family:inherit}
 .hd{position:sticky;top:0;z-index:40;background:rgba(246,241,231,.94);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
 .hd-in{max-width:1160px;margin:0 auto;padding:calc(10px + env(safe-area-inset-top)) 16px 0}
 .brandrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:8px}
-.brand{display:flex;align-items:baseline;gap:6px;text-decoration:none}
+.brand{display:flex;align-items:baseline;gap:6px;text-decoration:none;margin:0;font-size:inherit;font-weight:inherit;line-height:inherit;letter-spacing:inherit}
 .brand .o{font-size:11px;font-weight:800;color:var(--ink2);letter-spacing:-.2px}
 .brand b{display:inline-block;font-family:"Black Han Sans",Pretendard,sans-serif;font-size:19px;line-height:1.25;letter-spacing:-.4px;font-weight:400;
   background:var(--yellow);color:var(--ink);padding:1px 7px 3px;border-radius:6px;box-shadow:2px 2px 0 var(--ink)}
@@ -230,7 +230,7 @@ footer .ftlinks a{color:var(--ink2);font-weight:800;text-decoration:none;border-
 <header class="hd" id="hd">
   <div class="hd-in">
     <div class="brandrow">
-      <a class="brand" href="#" onclick="return false"><span class="o">오늘의</span><b>핫딜</b></a>
+      <h1 class="brand"><span class="o">오늘의</span><b>핫딜</b></h1>
       <div class="hd-r"><span>12.21 (월)</span><span class="sim">매일 업데이트</span></div>
     </div>
     <form class="srch" id="srch" role="search" onsubmit="return false">
