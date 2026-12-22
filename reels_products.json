@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T17:15:00+09:00",
+ "updated_at": "2026-12-22T21:05:00+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -735,6 +735,21 @@
    "channel": "쿠팡",
    "category": "식품",
    "date": "2026-12-18",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 53,
+   "name": "미즈코스 칼질 안전 손가락 보호대 스테인리스 손베임 커팅 핑거 가드",
+   "short": "손가락을 감싸 칼날을 막아주는 스테인리스 핑거 가드",
+   "price": null,
+   "priceText": "가격 확인",
+   "origPriceText": "",
+   "image": "img/reels_products/53_mizcos_finger_guard.jpg",
+   "link": "https://link.coupang.com/a/jGOKVgiIa4",
+   "channel": "쿠팡",
+   "category": "주방",
+   "date": "2026-12-22",
    "clip": "",
    "blog": ""
   }
