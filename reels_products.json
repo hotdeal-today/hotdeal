@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T21:05:00+09:00",
+ "updated_at": "2026-12-22T23:05:00+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -739,6 +739,36 @@
    "blog": ""
   },
   {
+   "no": 50,
+   "name": "벽걸이 양말 소형 속옷 2구 삶음 건조기 가전 세탁기 아기옷 분리세탁 통",
+   "short": "벽에 걸어 쓰는 2구 양말·속옷 세탁기, 삶음·건조까지",
+   "price": null,
+   "priceText": "가격 확인",
+   "origPriceText": "",
+   "image": "img/reels_products/50_wall_sock_washer.jpg",
+   "link": "https://link.coupang.com/a/jFopTmQCyW",
+   "channel": "쿠팡",
+   "category": "가전",
+   "date": "2026-12-22",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 51,
+   "name": "일상공감 일타오피 슬라이서, 옐로우, 2개",
+   "short": "꾹 누르면 한 번에 뚝딱, 일상공감 일타오피 슬라이서",
+   "price": null,
+   "priceText": "가격 확인",
+   "origPriceText": "",
+   "image": "img/reels_products/51_iltahopi_slicer.jpg",
+   "link": "https://link.coupang.com/a/jFoFEnSJuS",
+   "channel": "쿠팡",
+   "category": "주방",
+   "date": "2026-12-22",
+   "clip": "",
+   "blog": ""
+  },
+  {
    "no": 53,
    "name": "미즈코스 칼질 안전 손가락 보호대 스테인리스 손베임 커팅 핑거 가드",
    "short": "손가락을 감싸 칼날을 막아주는 스테인리스 핑거 가드",
@@ -747,6 +777,36 @@
    "origPriceText": "",
    "image": "img/reels_products/53_mizcos_finger_guard.jpg",
    "link": "https://link.coupang.com/a/jGOKVgiIa4",
+   "channel": "쿠팡",
+   "category": "주방",
+   "date": "2026-12-22",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 54,
+   "name": "비뜰렛 자석 양념통세트 스푼내장 조미료통 밀폐 용기 가루 보관",
+   "short": "자석으로 착 붙는 양념통, 뚜껑 안에 스푼까지 쏙",
+   "price": null,
+   "priceText": "가격 확인",
+   "origPriceText": "",
+   "image": "img/reels_products/54_bitlet_magnet_jar.jpg",
+   "link": "https://link.coupang.com/a/jGRJAnb1j2",
+   "channel": "쿠팡",
+   "category": "주방",
+   "date": "2026-12-22",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 55,
+   "name": "무타공 벽걸이 양념통 소스 조미료통 간장 식초 식용유 디스펜서",
+   "short": "간장·식초·식용유 눌러서 한 번에, 무타공 벽걸이 양념통",
+   "price": null,
+   "priceText": "가격 확인",
+   "origPriceText": "",
+   "image": "img/reels_products/55_wall_dispenser.jpg",
+   "link": "https://link.coupang.com/a/jGVS85HtUi",
    "channel": "쿠팡",
    "category": "주방",
    "date": "2026-12-22",
