@@ -614,7 +614,9 @@ function search(v){
   if(kwHits.length){
     var got = {};
     hits.forEach(function(it){ got[it.id]=1; });
-    hits = kwHits.filter(function(it){ return !got[it.id]; }).concat(hits);
+    var kwRest = kwHits.filter(function(it){ return !got[it.id]; });
+    /* 번호 검색(53·53번)은 번호가 정확히 맞는 상품이 항상 1순위 — '3번' 키워드가 '53번'에 부분 일치해도 뒤로 보낸다 */
+    hits = num ? hits.concat(kwRest) : kwRest.concat(hits);
   }
   /* ‘패션2번’ 같은 정확 일치를 맨 앞으로 */
   var exactItems = D.items.filter(function(it){
