@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T12:17:00+09:00",
+ "updated_at": "2026-12-23T15:54:07+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -822,6 +822,21 @@
    "origPriceText": "",
    "image": "img/reels_products/56_gitden_carbon_blanket.jpg",
    "link": "https://link.coupang.com/a/jHQl5dKoeG",
+   "channel": "쿠팡",
+   "category": "가전",
+   "date": "2026-12-23",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 57,
+   "name": "보르르 분유포트",
+   "short": "끓이고 식히고 43℃ 보온까지 한 번에, 보르르 분유포트",
+   "price": null,
+   "priceText": "가격 확인",
+   "origPriceText": "",
+   "image": "img/reels_products/57_borr_kettle.jpg",
+   "link": "https://link.coupang.com/a/jH7QsarDIy",
    "channel": "쿠팡",
    "category": "가전",
    "date": "2026-12-23",
