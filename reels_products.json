@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T15:54:07+09:00",
+ "updated_at": "2026-12-23T17:10:00+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -839,6 +839,51 @@
    "link": "https://link.coupang.com/a/jH7QsarDIy",
    "channel": "쿠팡",
    "category": "가전",
+   "date": "2026-12-23",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 58,
+   "name": "오드로이 라즈베리 살리실산 여드름 폼클렌징 (1+1 이벤트)",
+   "short": "1+1 이벤트, 라즈베리 살리실산 여드름 폼클렌징",
+   "price": 18500,
+   "priceText": "18,500원",
+   "origPriceText": "",
+   "image": "img/reels_products/58_oderoi_cleanser.jpg",
+   "link": "https://naver.me/xhPU3ALJ",
+   "channel": "네이버",
+   "category": "생활",
+   "date": "2026-12-23",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 59,
+   "name": "리턴트웬티 Return Twenty 60정",
+   "short": "60정 한 병으로 간편하게, 루모니크 리턴트웬티",
+   "price": null,
+   "priceText": "가격 확인",
+   "origPriceText": "",
+   "image": "img/reels_products/59_return_twenty.jpg",
+   "link": "https://link.coupang.com/a/jHSm2hCWAK",
+   "channel": "쿠팡",
+   "category": "식품",
+   "date": "2026-12-23",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 60,
+   "name": "모니브 제로지 베개 ZEROg Pillow 무중력 베개",
+   "short": "옆잠에도 얼굴 안 눌리는 무중력 경추 베개",
+   "price": null,
+   "priceText": "가격 확인",
+   "origPriceText": "",
+   "image": "img/reels_products/60_monive_zerog_pillow.jpg",
+   "link": "https://link.coupang.com/a/jIaybAO8Ky",
+   "channel": "쿠팡",
+   "category": "생활",
    "date": "2026-12-23",
    "clip": "",
    "blog": ""
