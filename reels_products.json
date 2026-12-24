@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T16:38:00+09:00",
+ "updated_at": "2026-12-24T17:11:00+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -959,6 +959,21 @@
    "link": "https://link.coupang.com/a/jJNcmTzej6",
    "channel": "쿠팡",
    "category": "생활",
+   "date": "2026-12-24",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 65,
+   "name": "노브랜드 푸짐한 소곱창 전골 냉장 2개 1kg",
+   "short": "끓이기만 하면 완성, 얼큰한 노브랜드 소곱창 전골 1kg x 2개",
+   "price": null,
+   "priceText": "가격 확인",
+   "origPriceText": "",
+   "image": "img/reels_products/65_nobrand_gopchang_jeongol.jpg",
+   "link": "https://link.coupang.com/a/jJQyXE0hSC",
+   "channel": "쿠팡",
+   "category": "식품",
    "date": "2026-12-24",
    "clip": "",
    "blog": ""
