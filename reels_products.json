@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T21:46:31+09:00",
+ "updated_at": "2026-12-25T22:16:06+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1169,6 +1169,21 @@
    "link": "https://link.coupang.com/a/jLQVi1VKp2",
    "channel": "쿠팡",
    "category": "생활",
+   "date": "2026-12-25",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 79,
+   "name": "스스디 네오 팬트리장 슈퍼싱글 이층침대",
+   "short": "계단 수납과 팬트리장을 품은 슈퍼싱글 이층침대",
+   "price": 2690000,
+   "priceText": "2,690,000원",
+   "origPriceText": "",
+   "image": "img/reels_products/79_ssudi_neo_pantry_bunk.jpg",
+   "link": "https://link.coupang.com/a/jLRJaDEGAu",
+   "channel": "쿠팡",
+   "category": "인테리어",
    "date": "2026-12-25",
    "clip": "",
    "blog": ""
