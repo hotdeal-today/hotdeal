@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T20:21:32+09:00",
+ "updated_at": "2026-12-25T20:58:51+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1139,6 +1139,21 @@
    "link": "https://link.coupang.com/a/jLKW27XTdQ",
    "channel": "쿠팡",
    "category": "생활",
+   "date": "2026-12-25",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 77,
+   "name": "유파 와플메이커 EKW-915WS",
+   "short": "뒤집어 굽는 원형 와플메이커, 유파 EKW-915WS",
+   "price": 22000,
+   "priceText": "22,000원",
+   "origPriceText": "",
+   "image": "img/reels_products/77_eupa_waffle_maker.jpg",
+   "link": "https://link.coupang.com/a/jLNy7y0f9M",
+   "channel": "쿠팡",
+   "category": "주방",
    "date": "2026-12-25",
    "clip": "",
    "blog": ""
