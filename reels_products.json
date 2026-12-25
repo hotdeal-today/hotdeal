@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T20:58:51+09:00",
+ "updated_at": "2026-12-25T21:46:31+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1154,6 +1154,21 @@
    "link": "https://link.coupang.com/a/jLNy7y0f9M",
    "channel": "쿠팡",
    "category": "주방",
+   "date": "2026-12-25",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 78,
+   "name": "비즈웨이브 무타공 벽걸이 비누 그라인더",
+   "short": "무타공으로 붙이는 벽걸이 비누 그라인더",
+   "price": 34800,
+   "priceText": "34,800원",
+   "origPriceText": "",
+   "image": "img/reels_products/78_bizwave_soap_grinder.jpg",
+   "link": "https://link.coupang.com/a/jLQVi1VKp2",
+   "channel": "쿠팡",
+   "category": "생활",
    "date": "2026-12-25",
    "clip": "",
    "blog": ""
