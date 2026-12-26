@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T22:16:06+09:00",
+ "updated_at": "2026-12-26T15:52:29+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1185,6 +1185,51 @@
    "channel": "쿠팡",
    "category": "인테리어",
    "date": "2026-12-25",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 80,
+   "name": "아이코어스 헤어 브러쉬 클리너 2개 (혼합색상)",
+   "short": "욕실 거름망·빗 머리카락 쓱쓱, 아이코어스 헤어 브러쉬 클리너 2개",
+   "price": 5040,
+   "priceText": "5,040원",
+   "origPriceText": "",
+   "image": "img/reels_products/80_aicoeus_hairbrush_cleaner.jpg",
+   "link": "https://link.coupang.com/a/jM6wFtRYpE",
+   "channel": "쿠팡",
+   "category": "생활",
+   "date": "2026-12-26",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 81,
+   "name": "커클랜드 시그니처 가염버터 453g (코스트코)",
+   "short": "큐브로 썰어 냉동실 직행, 커클랜드 시그니처 가염버터 453g",
+   "price": 16650,
+   "priceText": "16,650원",
+   "origPriceText": "",
+   "image": "img/reels_products/81_kirkland_salted_butter.jpg",
+   "link": "https://link.coupang.com/a/jM6wFDrbau",
+   "channel": "쿠팡",
+   "category": "식품",
+   "date": "2026-12-26",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 82,
+   "name": "맥코믹 그릴 메이트 몬트리올 스테이크 시즈닝 822g (코스트코)",
+   "short": "고기·수육·버섯까지 뿌려 먹는, 맥코믹 몬트리올 스테이크 시즈닝 822g",
+   "price": 16900,
+   "priceText": "16,900원",
+   "origPriceText": "",
+   "image": "img/reels_products/82_mccormick_montreal_steak.jpg",
+   "link": "https://link.coupang.com/a/jM6wFShtBc",
+   "channel": "쿠팡",
+   "category": "식품",
+   "date": "2026-12-26",
    "clip": "",
    "blog": ""
   }
