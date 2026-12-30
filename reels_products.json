@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T00:32:21+09:00",
+ "updated_at": "2026-12-31T00:53:47+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1289,6 +1289,21 @@
    "link": "https://link.coupang.com/a/jUkNpN6DTM",
    "channel": "쿠팡",
    "category": "주방",
+   "date": "2026-12-31",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 87,
+   "name": "에블모어 손쉬운 쓱싹이동 만능 지렛대",
+   "short": "혼자서도 냉장고·세탁기 쓱싹, 바퀴 달린 만능 지렛대",
+   "price": 8900,
+   "priceText": "8,900원",
+   "origPriceText": "",
+   "image": "img/reels_products/87_furniture_lifter.jpg",
+   "link": "https://link.coupang.com/a/jUlGiAvEaq",
+   "channel": "쿠팡",
+   "category": "생활",
    "date": "2026-12-31",
    "clip": "",
    "blog": ""
