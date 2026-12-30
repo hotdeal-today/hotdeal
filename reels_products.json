@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T22:50:57+09:00",
+ "updated_at": "2026-12-30T23:09:48+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1243,6 +1243,21 @@
    "image": "img/reels_products/83_daelim_auto_bidet.jpg",
    "link": "https://link.coupang.com/a/jUbdjFyODk",
    "channel": "쿠팡",
+   "category": "생활",
+   "date": "2026-12-30",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 84,
+   "name": "뉴트리케이 파라다이스 그레인 버닝컷 6파라돌 60정 30포, 3개",
+   "short": "리뷰 9,700건+ 6파라돌, 하루 1포 버닝컷 루틴",
+   "price": 72900,
+   "priceText": "72,900원",
+   "origPriceText": "144,000원",
+   "image": "img/reels_products/84_nutrik_burningcut.jpg",
+   "link": "https://naver.me/FoXxjQid",
+   "channel": "네이버",
    "category": "생활",
    "date": "2026-12-30",
    "clip": "",
