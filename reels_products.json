@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-27T16:11:26+09:00",
+ "updated_at": "2026-12-30T22:11:33+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1230,6 +1230,21 @@
    "channel": "쿠팡",
    "category": "식품",
    "date": "2026-12-26",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 83,
+   "name": "대림바스 자동 물내림 일체형 비데",
+   "short": "손 안 대고 자동 물내림, 대림바스 일체형 비데",
+   "price": 650760,
+   "priceText": "650,760원",
+   "origPriceText": "",
+   "image": "img/reels_products/83_daelim_auto_bidet.jpg",
+   "link": "https://link.coupang.com/a/jUbdjFyODk",
+   "channel": "쿠팡",
+   "category": "생활",
+   "date": "2026-12-30",
    "clip": "",
    "blog": ""
   }
