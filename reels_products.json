@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T00:53:47+09:00",
+ "updated_at": "2026-12-31T01:05:40+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1304,6 +1304,21 @@
    "link": "https://link.coupang.com/a/jUlGiAvEaq",
    "channel": "쿠팡",
    "category": "생활",
+   "date": "2026-12-31",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 88,
+   "name": "이치하라 일본 나무 초밥틀-사각 홈",
+   "short": "밥만 올려 꾹 누르면 끝, 이치하라 원목 사각 초밥틀",
+   "price": 13040,
+   "priceText": "13,040원",
+   "origPriceText": "",
+   "image": "img/reels_products/88_ichihara_sushi_mold.jpg",
+   "link": "https://link.coupang.com/a/jUnASoIwMK",
+   "channel": "쿠팡",
+   "category": "주방",
    "date": "2026-12-31",
    "clip": "",
    "blog": ""
