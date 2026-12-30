@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T23:09:48+09:00",
+ "updated_at": "2026-12-31T00:23:03+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1260,6 +1260,21 @@
    "channel": "네이버",
    "category": "생활",
    "date": "2026-12-30",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 86,
+   "name": "5겹 스테인리스 스틸 파 가위 1세트 다기능 다층 해초 야채 주방",
+   "short": "쪽파·김가루 5겹 날로 한 번에 싹둑, 연두 손잡이 파가위",
+   "price": 10700,
+   "priceText": "10,700원",
+   "origPriceText": "",
+   "image": "img/reels_products/86_herb_scissors.jpg",
+   "link": "https://link.coupang.com/a/jUkNpN6DTM",
+   "channel": "쿠팡",
+   "category": "주방",
+   "date": "2026-12-31",
    "clip": "",
    "blog": ""
   }
