@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T00:23:03+09:00",
+ "updated_at": "2026-12-31T00:32:21+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1260,6 +1260,21 @@
    "channel": "네이버",
    "category": "생활",
    "date": "2026-12-30",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 85,
+   "name": "명가삼대떡집 견과류가 가득한 쑥 호두 콩달떡 찹쌀떡 모찌 개별포장 쑥떡",
+   "short": "리뷰 8,800건+ 진도 해풍 쑥·견과 꽉 찬 100g 쑥떡",
+   "price": 15900,
+   "priceText": "15,900원",
+   "origPriceText": "28,000원",
+   "image": "img/reels_products/85_myeongga_mugwort_tteok.jpg",
+   "link": "https://naver.me/FJOeQJnP",
+   "channel": "네이버",
+   "category": "식품",
+   "date": "2026-12-31",
    "clip": "",
    "blog": ""
   },
