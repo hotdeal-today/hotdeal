@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T22:11:33+09:00",
+ "updated_at": "2026-12-30T22:33:54+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1242,6 +1242,21 @@
    "origPriceText": "",
    "image": "img/reels_products/83_daelim_auto_bidet.jpg",
    "link": "https://link.coupang.com/a/jUbdjFyODk",
+   "channel": "쿠팡",
+   "category": "생활",
+   "date": "2026-12-30",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 84,
+   "name": "에이팩 파이프 배관 수도 동파방지 보온커버 단열재 보온재 25mm x 1m",
+   "short": "동파 막는 은박 보온커버, 에이팩 파이프 보온재 25mm x 1m",
+   "price": 7480,
+   "priceText": "7,480원",
+   "origPriceText": "",
+   "image": "img/reels_products/84_apack_pipe_insulation.jpg",
+   "link": "https://link.coupang.com/a/jUcQ4vyeui",
    "channel": "쿠팡",
    "category": "생활",
    "date": "2026-12-30",
