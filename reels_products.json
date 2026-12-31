@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T01:05:40+09:00",
+ "updated_at": "2026-12-31T11:15:27+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1319,6 +1319,21 @@
    "link": "https://link.coupang.com/a/jUnASoIwMK",
    "channel": "쿠팡",
    "category": "주방",
+   "date": "2026-12-31",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 89,
+   "name": "수향미 골든퀸 3호 26년 햅쌀 10kg",
+   "short": "밥만 떠도 달고 고소한 누룽지향, 윤기·찰기 살아 있는 26년 햅쌀",
+   "price": 57990,
+   "priceText": "57,990원",
+   "origPriceText": "63,990원",
+   "image": "img/reels_products/89_suhyangmi_10kg.jpg",
+   "link": "https://naver.me/5WUVRCyr",
+   "channel": "네이버",
+   "category": "식품",
    "date": "2026-12-31",
    "clip": "",
    "blog": ""
