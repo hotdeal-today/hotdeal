@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T01:22:18+09:00",
+ "updated_at": "2027-01-02T01:33:22+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1407,6 +1407,21 @@
    "origPriceText": "44,900원",
    "image": "img/reels_products/94_boiling_seafood.jpg",
    "link": "https://naver.me/xoG01VwK",
+   "channel": "네이버",
+   "category": "식품",
+   "date": "2027-01-02",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 95,
+   "name": "상아제약 젖산마그네슘 액상 마시는 맥스 스피드 30병",
+   "short": "물 없이 뚜껑만 열어 한 병, 상큼한 파인애플맛 액상 젖산마그네슘 250mg + 아연·비타민B군 · 무료배송",
+   "price": 49800,
+   "priceText": "49,800원",
+   "origPriceText": "60,000원",
+   "image": "img/reels_products/95_magnesium.jpg",
+   "link": "https://naver.me/xYNARWYc",
    "channel": "네이버",
    "category": "식품",
    "date": "2027-01-02",
