@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T12:41:58+09:00",
+ "updated_at": "2027-01-01T13:00:11+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1349,6 +1349,21 @@
    "link": "https://link.coupang.com/a/jWP2L1Y3ae",
    "channel": "쿠팡",
    "category": "주방",
+   "date": "2027-01-01",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 91,
+   "name": "원터치 흡착 무타공 접이식 수건걸이 베란다 유리창 흡착 빨래건조대 행거",
+   "short": "유리창에 붙여 접었다 펴는 무타공 빨래건조대, 좁은 베란다에 딱",
+   "price": 0,
+   "priceText": "",
+   "origPriceText": "",
+   "image": "img/reels_products/91_suction_towel_rack.jpg",
+   "link": "https://link.coupang.com/a/jWRElgMEhg",
+   "channel": "쿠팡",
+   "category": "생활",
    "date": "2027-01-01",
    "clip": "",
    "blog": ""
