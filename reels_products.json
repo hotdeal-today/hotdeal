@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T13:15:11+09:00",
+ "updated_at": "2027-01-01T17:59:28+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1379,6 +1379,21 @@
    "link": "https://naver.me/FM9NuvwP",
    "channel": "네이버",
    "category": "생활",
+   "date": "2027-01-01",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 93,
+   "name": "천기누설 후포리 홍게포 홍게 다리 해각포 살로만 100g",
+   "short": "껍질 없이 홍게 다리살만 쫙 말린 순살 해각포, 뜯어서 바로 먹는 맥주 안주 · 배송비 4,000원",
+   "price": 22900,
+   "priceText": "22,900원",
+   "origPriceText": "",
+   "image": "img/reels_products/93_haegakpo.jpg",
+   "link": "https://naver.me/xwoILFRL",
+   "channel": "네이버",
+   "category": "식품",
    "date": "2027-01-01",
    "clip": "",
    "blog": ""
