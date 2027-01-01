@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T17:59:28+09:00",
+ "updated_at": "2027-01-02T01:22:18+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1395,6 +1395,21 @@
    "channel": "네이버",
    "category": "식품",
    "date": "2027-01-01",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 94,
+   "name": "훈훈수산 보일링 씨푸드 쉬림프 밀키트 보일링크랩",
+   "short": "손질 홍새우·가리비 관자·솔방울 오징어에 옥수수·감자까지, 데쳐서 특제 시즈닝에 비비면 끝나는 2~3인분 보일링 씨푸드 · 배송비 3,300원",
+   "price": 39900,
+   "priceText": "39,900원",
+   "origPriceText": "44,900원",
+   "image": "img/reels_products/94_boiling_seafood.jpg",
+   "link": "https://naver.me/xoG01VwK",
+   "channel": "네이버",
+   "category": "식품",
+   "date": "2027-01-02",
    "clip": "",
    "blog": ""
   }
