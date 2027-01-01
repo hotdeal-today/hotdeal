@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T01:33:22+09:00",
+ "updated_at": "2027-01-02T01:38:09+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1423,6 +1423,21 @@
    "image": "img/reels_products/95_magnesium.jpg",
    "link": "https://naver.me/xYNARWYc",
    "channel": "네이버",
+   "category": "식품",
+   "date": "2027-01-02",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 96,
+   "name": "맘쿠킹 피타브레드 생지 (냉동) 70g 12개입",
+   "short": "반으로 갈라 속을 채우는 주머니형 냉동 피타브레드, 70g 12개입 · 팬·에어프라이어로 간단히",
+   "price": 0,
+   "priceText": "",
+   "origPriceText": "",
+   "image": "img/reels_products/96_pita_bread.jpg",
+   "link": "https://link.coupang.com/a/jXJwMPAT7c",
+   "channel": "쿠팡",
    "category": "식품",
    "date": "2027-01-02",
    "clip": "",
