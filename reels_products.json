@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T13:00:11+09:00",
+ "updated_at": "2027-01-01T13:15:11+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1363,6 +1363,21 @@
    "image": "img/reels_products/91_suction_towel_rack.jpg",
    "link": "https://link.coupang.com/a/jWRElgMEhg",
    "channel": "쿠팡",
+   "category": "생활",
+   "date": "2027-01-01",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 92,
+   "name": "엔자이메디카 ATPro 다이제스트 골드 소화효소 90캡슐",
+   "short": "1캡슐에 13가지 소화효소 450mg + ATPro 25mg, 물로 꿀꺽 삼키는 캡슐형 효소",
+   "price": 55000,
+   "priceText": "55,000원",
+   "origPriceText": "75,000원",
+   "image": "img/reels_products/92_enzymedica_digest_gold.jpg",
+   "link": "https://naver.me/FM9NuvwP",
+   "channel": "네이버",
    "category": "생활",
    "date": "2027-01-01",
    "clip": "",
