@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T11:15:27+09:00",
+ "updated_at": "2027-01-01T12:41:58+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1335,6 +1335,21 @@
    "channel": "네이버",
    "category": "식품",
    "date": "2026-12-31",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 90,
+   "name": "Nessus 네스프레소 포드 버츄오용 재사용 키트, 네스프레소 버츄오용 오래된 커피 포드 재사용: 알루미늄 호일 씰 뚜껑 100개, 홀더, 브러시, 리필 가능한 버츄오 플러스",
+   "short": "버츄오 캡슐 100번 다시 쓰는 리필 키트, 호일 씰 100개·홀더·브러시 한 세트",
+   "price": 0,
+   "priceText": "",
+   "origPriceText": "",
+   "image": "img/reels_products/90_nessus_vertuo_kit.jpg",
+   "link": "https://link.coupang.com/a/jWP2L1Y3ae",
+   "channel": "쿠팡",
+   "category": "주방",
+   "date": "2027-01-01",
    "clip": "",
    "blog": ""
   }
