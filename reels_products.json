@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T12:56:55+09:00",
+ "updated_at": "2027-01-02T13:20:54+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1467,6 +1467,21 @@
    "origPriceText": "",
    "image": "img/reels_products/98_simplehuman_triple.jpg",
    "link": "https://link.coupang.com/a/jYvQK9RidU",
+   "channel": "쿠팡",
+   "category": "생활",
+   "date": "2027-01-02",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 99,
+   "name": "코멧 똑딱이 단추 달기 100p 세트, 혼합색상, 1세트",
+   "short": "펜치로 꾹 눌러 바느질 없이 다는 똑딱이 단추 100p 세트, 여러 색 혼합 + 전용 펜치 포함",
+   "price": 0,
+   "priceText": "",
+   "origPriceText": "",
+   "image": "img/reels_products/99_comet_snap.jpg",
+   "link": "https://link.coupang.com/a/jYx4ysoZHg",
    "channel": "쿠팡",
    "category": "생활",
    "date": "2027-01-02",
