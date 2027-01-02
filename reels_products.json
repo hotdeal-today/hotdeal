@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T01:38:09+09:00",
+ "updated_at": "2027-01-02T12:56:55+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1439,6 +1439,36 @@
    "link": "https://link.coupang.com/a/jXJwMPAT7c",
    "channel": "쿠팡",
    "category": "식품",
+   "date": "2027-01-02",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 97,
+   "name": "마스킹마스터 페인트칠 미용 고압 종이 재봉 커스터마이징 단일 항목",
+   "short": "한 손으로 마스킹테이프를 쭉 붙이고 그 자리에서 바로 자르는 페인트칠·줄눈 보양 도포기, 25mm 테이프용",
+   "price": 0,
+   "priceText": "",
+   "origPriceText": "",
+   "image": "img/reels_products/97_masking_master.jpg",
+   "link": "https://link.coupang.com/a/jYu2lcvIui",
+   "channel": "쿠팡",
+   "category": "생활",
+   "date": "2027-01-02",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 98,
+   "name": "심플휴먼 트리플 벽걸이 샤워 펌프 디스펜서 SIMPLEHUMAN",
+   "short": "벽에 붙여 샴푸·린스·바디워시를 3구에 나눠 담는 샤워 펌프 디스펜서, 투명 15oz 용기 3개",
+   "price": 0,
+   "priceText": "",
+   "origPriceText": "",
+   "image": "img/reels_products/98_simplehuman_triple.jpg",
+   "link": "https://link.coupang.com/a/jYvQK9RidU",
+   "channel": "쿠팡",
+   "category": "생활",
    "date": "2027-01-02",
    "clip": "",
    "blog": ""
