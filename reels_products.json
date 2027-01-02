@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T13:20:54+09:00",
+ "updated_at": "2027-01-02T15:43:18+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1482,6 +1482,21 @@
    "origPriceText": "",
    "image": "img/reels_products/99_comet_snap.jpg",
    "link": "https://link.coupang.com/a/jYx4ysoZHg",
+   "channel": "쿠팡",
+   "category": "생활",
+   "date": "2027-01-02",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 100,
+   "name": "공구PXJ 우레탄 폼건 무세척 스텐 우레탄폼건, 1개",
+   "short": "테프론 내부 코팅으로 폼이 눌어붙지 않아 세척 없이 쓰는 스테인리스 우레탄 폼건, 잔여물 막힘 방지",
+   "price": 0,
+   "priceText": "",
+   "origPriceText": "",
+   "image": "img/reels_products/100_pxj_foam_gun.jpg",
+   "link": "https://link.coupang.com/a/jYHVtQKJau",
    "channel": "쿠팡",
    "category": "생활",
    "date": "2027-01-02",
