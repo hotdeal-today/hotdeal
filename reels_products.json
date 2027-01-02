@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T16:10:01+09:00",
+ "updated_at": "2027-01-02T17:10:21+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1527,6 +1527,21 @@
    "origPriceText": "",
    "image": "img/reels_products/102_brisunshine_sol_mat.jpg",
    "link": "https://link.coupang.com/a/jYJ9tAQAqi",
+   "channel": "쿠팡",
+   "category": "생활",
+   "date": "2027-01-02",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 103,
+   "name": "성와담 비가림막 차양 고정 처마 어닝 캐노피",
+   "short": "현관문·창문 위 벽면에 고정해 빗물과 햇빛을 막아 주는 처마형 차양막, 곡선 지붕 블랙 프레임 어닝 캐노피",
+   "price": 0,
+   "priceText": "",
+   "origPriceText": "",
+   "image": "img/reels_products/103_seongwadam_awning.jpg",
+   "link": "https://link.coupang.com/a/jYOgZU7Pno",
    "channel": "쿠팡",
    "category": "생활",
    "date": "2027-01-02",
