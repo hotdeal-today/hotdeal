@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T15:49:26+09:00",
+ "updated_at": "2027-01-02T16:10:01+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1514,6 +1514,21 @@
    "link": "https://link.coupang.com/a/jYIBedrQM8",
    "channel": "쿠팡",
    "category": "주방",
+   "date": "2027-01-02",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 102,
+   "name": "BriSunshine 대형 조립식 솔매트 업소용 현관 발매트 출입구 바닥매트120*120cm",
+   "short": "현관 입구에 깔아 신발 밑 흙·먼지를 긁어내는 조립식 솔매트, 업소용 대형 120×120cm",
+   "price": 0,
+   "priceText": "",
+   "origPriceText": "",
+   "image": "img/reels_products/102_brisunshine_sol_mat.jpg",
+   "link": "https://link.coupang.com/a/jYJ9tAQAqi",
+   "channel": "쿠팡",
+   "category": "생활",
    "date": "2027-01-02",
    "clip": "",
    "blog": ""
