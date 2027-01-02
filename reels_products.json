@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T15:43:18+09:00",
+ "updated_at": "2027-01-02T15:49:26+09:00",
  "note": "릴스·쿠팡 인기상품 번호 목록. no는 고정 번호입니다. 새 상품은 기존 번호를 밀지 말고 6, 7, 8... 로만 추가하세요. pick.html과 index.html이 이 파일을 읽어 카드를 그립니다.",
  "products": [
   {
@@ -1499,6 +1499,21 @@
    "link": "https://link.coupang.com/a/jYHVtQKJau",
    "channel": "쿠팡",
    "category": "생활",
+   "date": "2027-01-02",
+   "clip": "",
+   "blog": ""
+  },
+  {
+   "no": 101,
+   "name": "Vakcig 싱크대 하부 수납장 3단 슬라이딩 서랍 카본 스틸 수납 선반 블랙 5단계 높이 조절",
+   "short": "싱크대 하부장에 쏙 넣고 3단 슬라이딩으로 꺼내 쓰는 카본 스틸 수납장, 높이 5단계 조절",
+   "price": 0,
+   "priceText": "",
+   "origPriceText": "",
+   "image": "img/reels_products/101_vakcig_sink_organizer.jpg",
+   "link": "https://link.coupang.com/a/jYIBedrQM8",
+   "channel": "쿠팡",
+   "category": "주방",
    "date": "2027-01-02",
    "clip": "",
    "blog": ""
